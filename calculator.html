@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carbon Calculator | EcoMove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Eco<span>Move</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="calculator.html" class="active">Carbon Calculator</a></li>
+      <li><a href="challenges.html">Daily Challenges</a></li>
+      <li><a href="spots.html">Eco Quiz</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h2 class="section-title">Weekly Eco-Impact Calculator</h2>
+    <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">
+      Enter your weekly exercise distance and plastic-free habits to see your positive impact on SDG 3 &amp; SDG 13.
+    </p>
+
+    <div class="card calc-box">
+      <div class="form-group">
+        <label for="distance">Walking / Running / Cycling Distance (km per week)</label>
+        <input type="number" id="distance" min="0" step="0.1" placeholder="e.g., 10">
+      </div>
+
+      <div class="form-group">
+        <label for="cups">Reusable Cups Used (times per week)</label>
+        <input type="number" id="cups" min="0" step="1" placeholder="e.g., 5">
+      </div>
+
+      <div class="form-group">
+        <label for="boxes">Reusable Lunchboxes Used (times per week)</label>
+        <input type="number" id="boxes" min="0" step="1" placeholder="e.g., 3">
+      </div>
+
+      <button type="button" class="btn" style="width: 100%;" onclick="calculateImpact()">Calculate Impact</button>
+
+      <div id="resultBox" class="result-box" style="display: none;">
+        <h3 style="color: var(--primary); margin-bottom: 12px;">Estimated Weekly Impact</h3>
+        <p><strong>CO₂ Reduced:</strong> <span id="co2Result" class="result-number">0</span> kg</p>
+        <p><strong>Single-Use Plastics Avoided:</strong> <span id="plasticResult" class="result-number">0</span> items</p>
+        <p><strong>Tree Equivalents (annualized):</strong> <span id="treeResult" class="result-number">0</span> trees</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EcoMove Project | Web Programming Final Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

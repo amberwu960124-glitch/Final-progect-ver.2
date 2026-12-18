@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Challenges | EcoMove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Eco<span>Move</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="calculator.html">Carbon Calculator</a></li>
+      <li><a href="challenges.html" class="active">Daily Challenges</a></li>
+      <li><a href="spots.html">Eco Quiz</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h2 class="section-title">Daily Eco-Points Challenges</h2>
+    <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">
+      Check off your green fitness and plastic-free habits today to earn Eco-Points.
+    </p>
+
+    <div class="card calc-box">
+      <div class="challenge-row">
+        <input type="checkbox" id="c1" class="challenge-item" data-points="20" onchange="updatePoints()">
+        <label for="c1">Walk, run, or cycle instead of taking a short scooter/car ride (+20 pts)</label>
+      </div>
+
+      <div class="challenge-row">
+        <input type="checkbox" id="c2" class="challenge-item" data-points="15" onchange="updatePoints()">
+        <label for="c2">Bring a reusable water bottle or cup all day (+15 pts)</label>
+      </div>
+
+      <div class="challenge-row">
+        <input type="checkbox" id="c3" class="challenge-item" data-points="15" onchange="updatePoints()">
+        <label for="c3">Use a reusable lunchbox or food container (+15 pts)</label>
+      </div>
+
+      <div class="challenge-row">
+        <input type="checkbox" id="c4" class="challenge-item" data-points="10" onchange="updatePoints()">
+        <label for="c4">Refuse plastic bags and utensils when ordering food (+10 pts)</label>
+      </div>
+
+      <div class="result-box">
+        <h3 style="color: var(--primary); margin: 0;">
+          Total Eco-Points Today: <span id="totalPoints" class="result-number">0</span> pts
+        </h3>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EcoMove Project | Web Programming Final Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
